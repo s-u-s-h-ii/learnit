@@ -1,4 +1,5 @@
-a=int(input("enter a number:"))
+a=int(input("enter a number 1:"))
 b=int(input("enter a number 2 :"))
-print(a+b)
+c=int(input("enter a number 3:"))
+print(a+b+c)
 
